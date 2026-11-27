@@ -1,0 +1,22 @@
+MINI CPU SCHEDULER - ACTUAL COMPARISON RESULTS
+
+Input: inputs/jobs1.txt (RR quantum = 2)
+Algorithm                   Avg waiting   Avg turnaround   Avg response   Context switches
+FCFS                               3.33             8.67           3.33                  2
+SJF                                3.33             8.67           3.33                  2
+SRTF                               3.00             8.33           2.00                  3
+RR (q = 2)                         6.00            11.33           1.00                  7
+
+Input: inputs/jobs2.txt (RR quantum = 2)
+Algorithm                   Avg waiting   Avg turnaround   Avg response   Context switches
+FCFS                              11.60            15.40          11.60                  4
+SJF                                2.80             6.60           2.80                  4
+SRTF                               2.80             6.60           2.80                  4
+RR (q = 2)                         5.40             9.20           3.40                  7
+
+Input: inputs/jobs3.txt (RR quantum = 2)
+Algorithm                   Avg waiting   Avg turnaround   Avg response   Context switches
+FCFS                               0.60             2.80           0.60                  2
+SJF                                0.20             2.40           0.20                  2
+SRTF                               0.20             2.40           0.20                  2
+RR (q = 2)                         0.60             2.80           0.40                  3

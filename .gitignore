@@ -1,0 +1,10 @@
+/scheduler
+/report
+/schedule.log
+*.o
+*.out
+*.log
+/build/
+.vscode/
+.idea/
+.DS_Store
